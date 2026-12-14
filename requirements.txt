@@ -1,0 +1,16 @@
+# Tested with Python 3.12 (pandas 2.2.3, scipy 1.18, scikit-learn 1.9, matplotlib 3.11, seaborn 0.13.2, missingno 0.5.2).
+# Data loading, cleaning, aggregation, and table output.
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+# Statistics (Spearman, Kruskal-Wallis, KS test) and imputation (SimpleImputer, KNNImputer).
+scipy>=1.11,<2.0
+scikit-learn>=1.4,<2.0
+# Charts and the missing-value visualisations.
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<0.14
+missingno>=0.5.2,<0.6
+# HTTP client for the first FX download (only used if data/raw/brl_usd_rates.json is missing).
+requests>=2.32,<3.0
+# Notebook interface and its Python kernel.
+jupyter>=1.1,<2.0
+ipykernel>=6.29,<7.0
